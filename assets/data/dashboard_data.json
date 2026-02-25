@@ -1,0 +1,48 @@
+{
+  "stats": {
+    "activeUsers": 27,
+    "totalActiveUsers": 80,
+    "questionsAnswered": 3298,
+    "avSessionLength": "2m 34s",
+    "startingKnowledge": 64,
+    "currentKnowledge": 86,
+    "knowledgeGain": 34,
+    "knowledgeGainPoints": [64, 66, 65, 68, 70, 72, 75, 80, 82, 84, 85, 86]
+  },
+  "activity": [
+    {"month": "JAN", "value": 100},
+    {"month": "FEB", "value": 250},
+    {"month": "MAR", "value": 150},
+    {"month": "APR", "value": 280},
+    {"month": "MAY", "value": 200},
+    {"month": "JUN", "value": 320},
+    {"month": "JUL", "value": 220},
+    {"month": "AUG", "value": 120},
+    {"month": "SEP", "value": 300},
+    {"month": "OCT", "value": 380},
+    {"month": "NOV", "value": 420},
+    {"month": "DEC", "value": 450}
+  ],
+  "weakestTopics": [
+    {"name": "Food Safety", "percentage": 74, "imagePath": "assets/images/food_safety.jpg", "isWeakest": true},
+    {"name": "Compliance Basics Procedures", "percentage": 52, "imagePath": "assets/images/compliance.jpg", "isWeakest": true},
+    {"name": "Company Networking", "percentage": 36, "imagePath": "assets/images/networking.jpg", "isWeakest": true}
+  ],
+  "strongestTopics": [
+    {"name": "Covid Protocols", "percentage": 95, "imagePath": "assets/images/covid.jpg", "isWeakest": false},
+    {"name": "Cyber Security Basics", "percentage": 92, "imagePath": "assets/images/cyber.jpg", "isWeakest": false},
+    {"name": "Social Media Policies", "percentage": 89, "imagePath": "assets/images/social.jpg", "isWeakest": false}
+  ],
+  "userLeaderboard": [
+    {"name": "Jesse Thomas", "points": 637, "correctness": 98, "imagePath": "assets/images/user1.jpg", "rank": 1, "trend": 1},
+    {"name": "Thisal Mathiyazhagan", "points": 637, "correctness": 89, "imagePath": "assets/images/user2.jpg", "rank": 2, "trend": -1},
+    {"name": "Helen Chuang", "points": 637, "correctness": 88, "imagePath": "assets/images/user3.jpg", "rank": 3, "trend": 1},
+    {"name": "Lura Silverman", "points": 637, "correctness": 88, "imagePath": "assets/images/user4.jpg", "rank": 4, "trend": 1}
+  ],
+  "groupsLeaderboard": [
+    {"name": "Houston Facility", "points": 52, "correctness": 97, "imagePath": "assets/images/group1.jpg", "rank": 1, "trend": 1},
+    {"name": "Test Group", "points": 52, "correctness": 95, "imagePath": "assets/images/group2.jpg", "rank": 2, "trend": -1},
+    {"name": "Sales Leadership", "points": 52, "correctness": 87, "imagePath": "assets/images/group3.jpg", "rank": 3, "trend": 1},
+    {"name": "Northeast Region", "points": 52, "correctness": 85, "imagePath": "assets/images/group4.jpg", "rank": 4, "trend": 1}
+  ]
+}
